@@ -1,0 +1,113 @@
+/* Navbar Background */
+.custom-navbar {
+    background: linear-gradient(90deg, #000000, #1a1a1a, #c1121f);
+    padding: 12px 0;
+    box-shadow: 0 4px 15px rgba(255, 0, 0, 0.4);
+}
+
+/* Brand Logo */
+.navbar-brand {
+    color: #ff2e2e !important;
+    font-size: 1.8rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.navbar-brand:hover {
+    color: #ffffff !important;
+    text-shadow: 0 0 10px #ff2e2e;
+}
+
+/* Navigation Links */
+.nav-link {
+    color: #ffffff !important;
+    font-weight: 500;
+    margin: 0 10px;
+    position: relative;
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+.nav-link:hover {
+    color: #ff2e2e !important;
+}
+
+/* Underline Animation */
+.nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    width: 0;
+    height: 2px;
+    background: #ff2e2e;
+    transition: 0.3s;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+/* Active Link */
+.nav-link.active {
+    color: #ff2e2e !important;
+    font-weight: 700;
+}
+
+/* Search Input */
+.search-box {
+    border-radius: 25px;
+    border: 2px solid #ff2e2e;
+    background-color: #111;
+    color: #fff;
+    padding: 8px 15px;
+}
+
+.search-box::placeholder {
+    color: #ccc;
+}
+
+.search-box:focus {
+    background-color: #111;
+    color: white;
+    border-color: #ff2e2e;
+    box-shadow: 0 0 10px rgba(255, 46, 46, 0.7);
+}
+
+/* Search Button */
+.search-btn {
+    background: #ff2e2e;
+    color: white;
+    border-radius: 25px;
+    padding: 8px 20px;
+    font-weight: 600;
+    border: none;
+    transition: 0.3s;
+}
+
+.search-btn:hover {
+    background: #cc0000;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 0 12px rgba(255, 46, 46, 0.8);
+}
+
+/* Mobile Menu Button */
+.navbar-toggler {
+    border: 1px solid #ff2e2e;
+    background-color: white;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+    .navbar-nav {
+        text-align: center;
+        margin-top: 15px;
+    }
+
+    .search-box {
+        margin-top: 10px;
+    }
+}

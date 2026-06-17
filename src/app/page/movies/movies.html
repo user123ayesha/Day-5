@@ -1,0 +1,39 @@
+<h1>Movies</h1>
+
+<div class="movie-container">
+
+  <div class="movie-card" *ngFor="let movie of movies">
+
+    <img
+      [src]="movie.image?.medium"
+      [alt]="movie.name"
+      width="200">
+
+    <h3>{{ movie.name }}</h3>
+
+    <p><strong>Language:</strong> {{ movie.language }}</p>
+
+    <p><strong>Genres:</strong> {{ movie.genres?.join(', ') }}</p>
+
+  </div>
+
+  
+
+
+  
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
